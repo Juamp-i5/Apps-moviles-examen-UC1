@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">ExamenU1</string>
+    <string name="btn_gk_text">°K</string>
+    <string name="tv_titulo_text">Convertidor de grados</string>
+    <string name="et_c_hint">Grados Celsius</string>
+    <string name="et_f_hint">Grados Fahrenheit</string>
+    <string name="et_k_hint">Grados Kelvin</string>
+    <string name="tv_c_text">C°</string>
+    <string name="tv_f_text">F°</string>
+    <string name="tv_k_text">K°</string>
+    <string name="btn_gc_text">°C</string>
+    <string name="btn_gf_text">°F</string>
+    <string name="btn_borrar_text">Borrar textos</string>
+
+    <string name="alert_title_aviso">Aviso</string>
+    <string name="alert_title_error">Error</string>
+    <string name="alert_msg_fahrenheit">Se usarán los grados Fahrenheit para convertir.</string>
+    <string name="alert_msg_celsius">Se usarán los grados Celsius para convertir.</string>
+    <string name="alert_msg_no_valor">No hay nada por convertir</string>
+    <string name="alert_btn_aceptar">Aceptar</string>
+</resources>
